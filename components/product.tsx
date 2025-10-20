@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { siteContent } from "@/lib/content"
-
+import Image from "next/image"
 export function Product() {
   const mlUrl = `${siteContent.mercadoLibre.url}?${siteContent.mercadoLibre.utmParams}`
 
@@ -11,11 +11,13 @@ export function Product() {
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Product Image */}
           <div className="relative aspect-square overflow-hidden rounded-2xl">
-            <img
-              src="/paquete-de-yerba-mate-artesanal-empaque-natural-pr.jpg"
-              alt={siteContent.product.name}
-              className="h-full w-full object-cover"
-            />
+            <Image
+  src="/mate-argentino-con-yerba-en-mesa-de-madera-natural.jpg"
+  alt="Yerba Mate Tradicional"
+  width={800}
+  height={600}
+  className="h-full w-full object-cover"
+/>
           </div>
 
           {/* Product Info */}

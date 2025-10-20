@@ -1,4 +1,5 @@
 import { siteContent } from "@/lib/content"
+import Image from "next/image"
 
 export function Gallery() {
   const images = siteContent.gallery?.images || []
@@ -21,12 +22,13 @@ export function Gallery() {
                 key={index}
                 className="group relative aspect-[4/3] overflow-hidden rounded-2xl shadow-sm ring-1 ring-border/10"
               >
-                <img
-                  src={image.src || "/placeholder.svg"}
-                  alt={image.alt || "Imagen de galería"}
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                  loading="lazy"
-                />
+               <Image
+  src="/mate-argentino-con-yerba-en-mesa-de-madera-natural.jpg"
+  alt="Yerba Mate Tradicional"
+  width={800}
+  height={600}
+  className="h-full w-full object-cover"
+/>
               </div>
             ))}
           </div>

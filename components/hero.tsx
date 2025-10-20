@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { siteContent } from "@/lib/content"
 import { ArrowRight } from "lucide-react"
-
+import Image from "next/image"
 export function Hero() {
   const mlUrl = `${siteContent.mercadoLibre.url}?${siteContent.mercadoLibre.utmParams}`
 
@@ -30,7 +30,13 @@ export function Hero() {
 
           {/* Hero Image */}
           <div className="relative aspect-square overflow-hidden rounded-2xl lg:aspect-auto lg:h-[600px]">
-            <img src="/mate-argentino-con-yerba-en-mesa-de-madera-natural.jpg" alt="Yerba Mate Tradicional" className="h-full w-full object-cover" />
+            <Image
+  src="/mate-argentino-con-yerba-en-mesa-de-madera-natural.jpg"
+  alt="Yerba Mate Tradicional"
+  width={800}
+  height={600}
+  className="h-full w-full object-cover"
+/>
           </div>
         </div>
       </div>

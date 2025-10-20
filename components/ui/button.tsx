@@ -8,7 +8,8 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, asChild = false, size = "md", ...props }, ref) => {
-    const Comp: any = asChild ? "span" : "button"
+   const Comp = (asChild ? "span" : "button") as React.ElementType
+
 
     const sizeClasses =
       size === "sm"
