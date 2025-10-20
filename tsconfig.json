@@ -1,27 +1,37 @@
 {
   "compilerOptions": {
+    /* === Target & Environment === */
     "target": "ES2017",
     "lib": ["dom", "dom.iterable", "esnext"],
+
+    /* === TypeScript Strictness === */
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
     "noEmit": true,
     "esModuleInterop": true,
+
+    /* === Module Resolution === */
     "module": "esnext",
     "moduleResolution": "bundler",
     "resolveJsonModule": true,
     "isolatedModules": true,
     "jsx": "preserve",
     "incremental": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
+
+    /* === Next.js Plugin === */
+    "plugins": [{ "name": "next" }],
+
+    /* === Import Aliases === */
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./*"]
     }
   },
+
+  /* === Included Files === */
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+
+  /* === Excluded Folders === */
   "exclude": ["node_modules"]
 }
