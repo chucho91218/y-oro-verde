@@ -14,7 +14,7 @@ export function Benefits() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="mb-12 text-center">
           <h2 className="font-serif text-3xl font-bold text-balance text-foreground md:text-4xl">
-            ¿Por qué elegir Yerbas Ejemplo?
+            ¿Por qué elegir Oro Verde?
           </h2>
         </div>
 

@@ -14,13 +14,13 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: "Yerbas Ejemplo - Yerba Mate Natural de Misiones",
+  title: "Oro Verde - Yerba Mate ",
   description:
-    "Yerbas naturales, suaves y elaboradas en Misiones, Argentina. 100% natural, sin TACC, secado artesanal.",
-  keywords: "yerba mate, yerba natural, yerba argentina, yerba misiones, mate argentino",
+    "Una yerba suave hecha en Argentina. 100% natural, sin TACC, secado artesanal.",
+  keywords: "yerba mate, yerba natural, yerba argentina, yerba , mate argentino",
   openGraph: {
-    title: "Yerbas Ejemplo - Yerba Mate Natural de Misiones",
-    description: "Yerbas naturales, suaves y elaboradas en Misiones, Argentina.",
+    title: "Oro Verde - Yerba Mate Natural",
+    description: "Una yerba suave hecha en Argentina.",
     type: "website",
   },
   generator: "v0.app",
